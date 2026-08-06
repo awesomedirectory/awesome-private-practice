@@ -103,6 +103,8 @@ Solo and group practices run on a stack that looks nothing like a hospital's. Th
 - [Mental Health Apps Directory](https://awesomedirectory.github.io/mental-health-apps-directory/) - Apps and platforms for mental health support, therapy, and self-guided care.
 - [Telehealth Therapy Tools](https://awesomedirectory.github.io/telehealth-therapy-tools/) - Software for delivering therapy remotely — video platforms, secure messaging, and practice tools.
 - [EMDR Therapy Resources](https://awesomedirectory.github.io/emdr-therapy-resources/) - EMDR protocol references, training bodies, and bilateral stimulation tools.
+- [Awesome Transcription](https://awesomedirectory.github.io/awesome-transcription/) - Speech-to-text tools — desktop apps, APIs, open-source models, and services for turning audio and video into usable text.
+- [Awesome Wedding Planning](https://awesomedirectory.github.io/awesome-wedding-planning/) - Seating charts and floor plans, RSVP and guest management, registries, budgeting, and tools for professional wedding planners.
 
 ## Contributing
 
