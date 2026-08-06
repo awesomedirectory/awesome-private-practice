@@ -1,0 +1,18 @@
+title: Awesome Private Practice
+description: "Practice management, billing, scheduling, documentation, and marketing tools for therapists, counselors, and small clinical practices."
+url: "https://awesomedirectory.github.io"
+baseurl: "/awesome-private-practice"
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+twitter:
+  username: awesomedirectory
+  card: summary
+social:
+  name: Awesome Directory
+  links:
+    - https://github.com/awesomedirectory
+author:
+  name: Awesome Directory
+  url: https://github.com/awesomedirectory
+keywords: "private practice software, therapy practice management, EHR for therapists, awesome list, curated tools"
