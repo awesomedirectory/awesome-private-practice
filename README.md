@@ -78,7 +78,7 @@ Solo and group practices run on a stack that looks nothing like a hospital's. Th
 *Diagrams, measures, and instruments used in the room.*
 
 * [Ecomap Creator](https://ecomapcreator.com) - Native iPad and web ecomap tool using Hartman-standard notation, with energy-flow direction on connections and 18 system categories. Works offline.
-* [GenogramAI](https://genogramai.com) - AI-assisted genogram creation for therapists and family systems work.
+* [GenogramAI](https://genogramai.com) - AI-assisted genogram creation for therapists and family systems work. The [free genogram maker](https://genogramai.com/genogram-creator) draws a McGoldrick-standard genogram from a plain-English description, with [clinical templates](https://genogramai.com/genogram-template) for therapy, social work, and nursing.
 * [Genogram Creator](https://genogramcreator.com) - Native iPad and Mac genogram maker with 100+ clinical symbols and PDF/PNG/SVG export, fully offline.
 * [Greenspace Health](https://greenspacehealth.com) - Measurement-based care platform for administering and tracking outcome measures.
 * [NovoPsych](https://novopsych.com) - Library of validated psychometric assessments with automated scoring and reporting.
