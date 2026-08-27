@@ -63,6 +63,7 @@ Solo and group practices run on a stack that looks nothing like a hospital's. Th
 * [Google Voice for Workspace](https://workspace.google.com/products/voice/) - Secondary business number, available under a Workspace BAA.
 * [OpenPhone](https://openphone.com) - Business phone and texting; verify BAA availability before using it for client-identifiable content.
 * [Spruce Health](https://sprucehealth.com) - HIPAA-compliant messaging, voice, and fax built for small healthcare practices.
+* [Workforce Wave](https://www.workforcewave.com) - AI voice agent that answers, screens, and books calls after hours; verify BAA availability before using it for client-identifiable content.
 * [Zoom for Healthcare](https://zoom.us/healthcare) - The BAA-backed tier of Zoom, widely used for teletherapy.
 
 ## Documentation & Note-Taking
