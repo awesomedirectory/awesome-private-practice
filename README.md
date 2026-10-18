@@ -52,6 +52,7 @@ Solo and group practices run on a stack that looks nothing like a hospital's. Th
 *Getting found outside the directories.*
 
 * [Brighter Vision](https://brightervision.com) - Done-for-you website service built specifically for therapists, on a monthly subscription.
+* [Helmpages](https://helmpages.com/) - Websites for independent professionals and small businesses, built and kept current by sending a message. Paid, with a free trial.
 * [PracticeWoven](https://practicewoven.com) - Vertical site builder for therapy and coaching practices: 150 hand-drawn templates, specialty SEO landing pages, state-board license verification badges, and HIPAA-aware forms with Good Faith Estimate and 988 crisis-line language built in.
 * [Squarespace](https://squarespace.com) - General-purpose site builder commonly used by practices that want design control and will handle compliance themselves.
 * [TherapySites](https://therapysites.com) - Template websites for mental health professionals with built-in scheduling add-ons.
